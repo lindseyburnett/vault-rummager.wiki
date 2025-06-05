@@ -144,8 +144,12 @@ Ultimately, vault rummager will accurately tell me Taylor Swift's age as long as
 **Taylor Alison Swift** born December 13, 1989
 ```
 
+![correct answer](https://raw.githubusercontent.com/lindseyburnett/vault-rummager/refs/heads/main/imgs/correct-answer.gif)
+
+
 The fallback logic is clearly still broken - it can't tell you what 2+2 equals.
 
+![fallback broken demo](https://raw.githubusercontent.com/lindseyburnett/vault-rummager/refs/heads/main/imgs/fallback.gif)
 
 But I learned a ton about embeddings, vector search tradeoffs, prompt engineering, and Ollama integration.  I also learned how much of an *art* it is to chunk data and determine an appropriate threshold levels.  Art has never really been my thing.
 
